@@ -1,0 +1,109 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": ["https://stac-extensions.github.io/cmip6/v1.0.0/schema.json"],
+  "id": "CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp126.r1i1p1f1.Amon.tasmin.gn.v20191108",
+  "collection": "cmip6",
+  "geometry": {
+    "coordinates": [
+      [
+        [-180, -89.14152],
+        [178.875, -89.14152],
+        [178.875, 89.14152],
+        [-180, 89.14152],
+        [-180, -89.14152]
+      ]
+    ],
+    "type": "Polygon"
+  },
+  "bbox": [-180, -89.14152, 178.875, 89.14152],
+  "properties": {
+    "cmip6:further_info_url": "https://furtherinfo.es-doc.org/CMIP6.MRI.MRI-ESM2-0.ssp126.none.r1i1p1f1",
+    "cmip6:source_type": "AOGCM AER CHEM",
+    "start_datetime": "2015-01-16T12:00:00Z",
+    "end_datetime": "2300-12-16T12:00:00Z",
+    "cmip6:institution_id": "MRI",
+    "cmip6:variable_long_name": "Daily Minimum Near-Surface Air Temperature",
+    "cmip6:mip_era": "CMIP6",
+    "project": "CMIP6",
+    "cmip6:access": ["HTTPServer"],
+    "cmip6:nominal_resolution": "100 km",
+    "title": "CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp126.r1i1p1f1.Amon.tasmin.gn.v20191108",
+    "cmip6:sub_experiment_id": "none",
+    "datetime": "2157-12-31T12:00:00Z",
+    "cmip6:frequency": "mon",
+    "cmip6:experiment_id": "ssp126",
+    "aggregation_status": "OK",
+    "cmip6:table_id": "Amon",
+    "cmip6:activity_id": "ScenarioMIP",
+    "product": "model-output",
+    "model_cohort": "Registered",
+    "cmip6:grid_label": "gn",
+    "created": "2025-01-24T16:04:28.722030Z",
+    "cmip6:cf_standard_name": "air_temperature",
+    "cmip6:data_specs_version": "01.00.29",
+    "cmip6:variable_id": "tasmin",
+    "cmip6:variable_units": "K",
+    "cmip6:source_id": "MRI-ESM2-0",
+    "cmip6:experiment_title": "update of RCP2.6 based on SSP1",
+    "cmip6:citation_url": "http://cera-www.dkrz.de/WDCC/meta/CMIP6/CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp126.r1i1p1f1.Amon.tasmin.gn.v20191108.json",
+    "cmip6:variant_label": "r1i1p1f1",
+    "realm": ["atmos"],
+    "cmip6:retracted": false,
+    "updated": "2026-02-11T12:31:17.570620Z",
+    "cmip6:grid": "native atmosphere TL159 gaussian grid (160x320 latxlon)"
+  },
+  "links": [
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://api.stac.ceda.ac.uk/collections/cmip6/items/CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp126.r1i1p1f1.Amon.tasmin.gn.v20191108"
+    },
+    {
+      "rel": "parent",
+      "type": "application/json",
+      "href": "https://api.stac.ceda.ac.uk/collections/cmip6"
+    },
+    {
+      "rel": "collection",
+      "type": "application/json",
+      "href": "https://api.stac.ceda.ac.uk/collections/cmip6"
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://api.stac.ceda.ac.uk/"
+    }
+  ],
+  "assets": {
+    "padocc_report": {
+      "roles": ["reference"],
+      "href": "https://dap.ceda.ac.uk/badc/cmip6/metadata/kerchunk/pipeline1/ScenarioMIP/MRI/MRI-ESM2-0/k1.0_report/CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp126.r1i1p1f1.Amon.tasmin.gn.v20191108.k1.0_report.json",
+      "type": "application/json",
+      "title": "PADOCC Aggregation Data Report"
+    },
+    "thumbnail": {
+      "roles": ["thumbnail"],
+      "href": "https://dap.ceda.ac.uk/badc/cmip6/metadata/STAC/item_thumbnails/ScenarioMIP/MRI/MRI-ESM2-0/thumb_CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp126.r1i1p1f1.Amon.tasmin.gn.v20191108.jpg",
+      "type": "image/jpeg"
+    },
+    "reference_file": {
+      "open_zarr_kwargs": {
+        "decode_times": true
+      },
+      "roles": ["reference", "data"],
+      "href": "https://dap.ceda.ac.uk/badc/cmip6/metadata/kerchunk/pipeline1/ScenarioMIP/MRI/MRI-ESM2-0/kr1.0/CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp126.r1i1p1f1.Amon.tasmin.gn.v20191108.kr1.0.json",
+      "type": "application/json"
+    },
+    "data0001": {
+      "roles": ["data"],
+      "href": "https://dap.ceda.ac.uk/badc/cmip6/data/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp126/r1i1p1f1/Amon/tasmin/gn/v20191108/tasmin_Amon_MRI-ESM2-0_ssp126_r1i1p1f1_gn_201501-210012.nc",
+      "type": "application/netcdf"
+    },
+    "data0002": {
+      "roles": ["data"],
+      "href": "https://dap.ceda.ac.uk/badc/cmip6/data/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp126/r1i1p1f1/Amon/tasmin/gn/v20191108/tasmin_Amon_MRI-ESM2-0_ssp126_r1i1p1f1_gn_210101-230012.nc",
+      "type": "application/netcdf"
+    }
+  }
+}

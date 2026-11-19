@@ -1,0 +1,73 @@
+[project]
+name = "esgf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "Zach Price", email = "pricezt@ornl.gov" }]
+requires-python = ">=3.14"
+dependencies = [
+    "blake3>=1.0.10",
+    "cf-xarray>=0.11.3",
+    "cyclopts>=4.25.3",
+    "datamodel-code-generator[debug]>=0.83.0",
+    "esgvoc>=6.1.0",
+    "fsspec-pydantic>=0.1.0",
+    "globus-sdk>=4.9.0",
+    "globusfs>=0.2.1",
+    "multiformats>=0.3.1.post4",
+    "prefect>=3.8.6",
+    "pystac-client>=0.9.0",
+    "python-magic>=0.4.27",
+    "rioxarray>=0.23.0",
+    "shapely>=2.1.2",
+    "stac-pydantic>=3.6.0",
+    "universal-pathlib>=0.3.10",
+    "virtualizarr>=2.7.3",
+    "xarray[io,parallel]>=2026.7.0",
+    "xstac>=1.2.0",
+]
+
+[project.scripts]
+esgf = "esgf.__main__:app"
+
+[project.entry-points."esgf.publish.flows"]
+cmip6 = "esgf.cli.commands.publish.flows:default_publication_flow"
+cmip6plus = "esgf.cli.commands.publish.flows:default_publication_flow"
+
+[project.entry-points."esgf.command_providers"]
+publish = "esgf.cli.commands.publish.__main__:app"
+transfer = "esgf.cli.commands.transfer.__main__:app"
+
+[project.entry-points."esgf.mirror"]
+globus = "esgf.cli.commands.publish.mirror:generate_globus_asset"
+
+[project.entry-points."esgf.link_provider"]
+kerchunk = "esgf.cli.commands.publish.links:build_kerchunk_link"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["ALL"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.flake8-type-checking]
+runtime-evaluated-base-classes = ["pydantic.BaseModel", "stac_pydantic.Item"]
+runtime-evaluated-decorators = [
+    "cyclopts.App.command",
+    "cyclopts.App.default",
+    "prefect.task",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis-jsonschema>=0.23.1",
+    "jsonschema-pydantic-converter>=0.4.1",
+    "pytest>=9.1.1",
+]

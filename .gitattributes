@@ -1,0 +1,1 @@
+tests/fixtures/drs_dirs/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp126/r1i1p1f1/Amon/tasmin/gn/v20191108/tasmin_Amon_MRI-ESM2-0_ssp126_r1i1p1f1_gn_201501-210012.nc filter=lfs diff=lfs merge=lfs -text
